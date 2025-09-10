@@ -1,0 +1,74 @@
+<!Doctype.html>
+<html>
+<head>
+<title>new reg</title>
+<h2> reg form </h2>
+
+<style>
+
+body{background-color:lightblue}
+input{padding:10px}
+</style>
+
+
+</head>
+
+<body>
+<form onSubmit=" return Validate()">
+name:<input type="text" id="name" placeholder="name"><br>
+
+email:<input type="text" id="email" placeholder="email"><br>
+
+phno:<input type="text" id="phno" placeholder="phno"><br>
+
+d o b:<input type="date" id="dob" placeholder="dob"><br>
+
+<input type = submit id="Submit">
+</form>
+
+</body>
+
+<script>
+
+ function Validate(){
+const name = document.getElementById("name").value.trim();
+const email = document.getElementById("email").value.trim();
+const phno = document.getElementById("phno").value.trim();
+const dob = document.getElementById("dob").value.trim();
+
+if(!name){
+alert('enter name');
+return false;}
+
+if(!email){
+alert('enter email');
+return false;}
+else if(!email.includes('@')||!email.includes('.')){
+alert("enter valid email");
+return false;}
+
+
+if(!phno){
+alert('enter phno');
+return false;}
+
+
+if(!dob){
+alert('enter dob');
+return false;}
+
+alert("accepted")
+return true;
+
+
+
+
+
+}
+
+</script>
+
+
+
+
+</html>
